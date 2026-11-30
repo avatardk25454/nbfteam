@@ -4513,5 +4513,24 @@
         ]
       }
     ]
+  },
+  {
+    "id": "семьисторийдвух",
+    "title": "Семь историй двух угасающих огоньков",
+    "cover": "https://cover.cdnlibs.org/uploads/cover/futatsu-no-kieyuku-tomoshibi-no-nanatsu-no-monogatari-wn/cover/c2aec71a-2072-4a2c-8b1b-36d0d5152595.jpg",
+    "rating": "10.0",
+    "type": "novel",
+    "tag": "Перевожу",
+    "volumes": [
+      {
+        "name": "Том 1",
+        "chapters": [
+          {
+            "title": "Глава 1",
+            "url": "https://ranobelib.me/ru/280740--futatsu-no-kieyuku-tomoshibi-no-nanatsu-no-monogatari-wn/read/v1/c1?bid&ui=10492466"
+          }
+        ]
+      }
+    ]
   }
 ]
