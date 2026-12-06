@@ -240,6 +240,15 @@
     "tag": "Перевожу",
     "volumes": [
       {
+        "name": "Том 3",
+        "chapters": [
+          {
+            "title": "Глава 0: Начальные иллюстрации",
+            "url": "https://nbfteam.me/read/1160"
+          }
+        ]
+      },
+      {
         "name": "Том 2",
         "chapters": [
           {
