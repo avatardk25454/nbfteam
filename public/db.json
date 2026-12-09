@@ -4833,5 +4833,24 @@
         ]
       }
     ]
+  },
+  {
+    "id": "моябезработнаяс",
+    "title": "Моя безработная собутыльница прославилась в сети и стала любимицей всей страны",
+    "cover": "https://cover.cdnlibs.org/uploads/cover/nomitomodachi-no-niito-nakama-ga-bazutte-kokuminteki-joyuu-ni-natta-ln/cover/17dc7cf4-a10b-4f4c-8bc8-d260845bde32.jpg",
+    "rating": "10.0",
+    "type": "novel",
+    "tag": "Перевожу",
+    "volumes": [
+      {
+        "name": "Том 1",
+        "chapters": [
+          {
+            "title": "Глава 0: Начальные иллюстрации",
+            "url": "https://ranobelib.me/ru/280222--nomitomodachi-no-niito-nakama-ga-bazutte-kokuminteki-joyuu-ni-natta-ln/read/v1/c0?bid&ui=10492466"
+          }
+        ]
+      }
+    ]
   }
 ]
