@@ -5107,6 +5107,15 @@
     "tag": "Перевожу",
     "volumes": [
       {
+        "name": "Том 2",
+        "chapters": [
+          {
+            "title": "Глава 0: Начальные иллюстрации",
+            "url": "https://nbfteam.me/read/1218"
+          }
+        ]
+      },
+      {
         "name": "Том 1",
         "chapters": [
           {
