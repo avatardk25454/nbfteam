@@ -5097,5 +5097,24 @@
         ]
       }
     ]
+  },
+  {
+    "id": "амамориджуннавл",
+    "title": "Амамори Джунна — влажная",
+    "cover": "https://api.nbfteam.me/storage/v1/object/public/covers/lib/cf5d41bd-7bec-4141-b161-7fc335d01cfc.jpg",
+    "rating": "10.0",
+    "type": "manga",
+    "tag": "Перевожу",
+    "volumes": [
+      {
+        "name": "Том 1",
+        "chapters": [
+          {
+            "title": "Глава 0: Начальные иллюстрации",
+            "url": "https://nbfteam.me/read/1202"
+          }
+        ]
+      }
+    ]
   }
 ]
